@@ -4,7 +4,7 @@ password: **12345**
 
 Dashboard preview showing ABC Store's orders vs sales trend by month, channel-wise order share pie chart, men vs women sales split, order status breakdown, top 5 states by sales, and age-group-wise sales by gender
 
-![dashboard-image](ddashboard-image.png)
+![dashboard-image](dashboard-image.png)
 
 ## Project Purpose
 
